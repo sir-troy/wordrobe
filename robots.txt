@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://wordrobe.useful-indeed.com/sitemap.xml
