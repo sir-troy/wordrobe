@@ -4,7 +4,7 @@ Dress your words up: a fancy text generator.
 
 **Live:** https://wordrobe.useful-indeed.com
 
-Wordrobe is a fancy text generator. Type a word or a sentence once and it tries on 56 looks at the same time: bold, italic, cursive script, gothic, bubble, small caps, upside down, glitch and more. Tap a look to copy it and paste it into a bio, a username, a caption or a chat. Every look is made of Unicode characters, not fonts, so it keeps its style almost anywhere plain text goes.
+Wordrobe is a fancy text generator. Type a word or a sentence once and it tries on 54 looks at the same time: bold, italic, cursive script, gothic, bubble, small caps, upside down, glitch and more. Tap a look to copy it and paste it into a bio, a username, a caption or a chat. Every look is made of Unicode characters, not fonts, so it keeps its style almost anywhere plain text goes.
 
 ## How to use
 
