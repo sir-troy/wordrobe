@@ -3,6 +3,16 @@ window.USEFUL_VERSION_LOG = {
   "app": "Wordrobe",
   "entries": [
     {
+      "version": "1.2",
+      "date": "2026-12-31",
+      "notes": [
+        "Turn styled text back into plain text",
+        "16 ways to change text: case, spaces, lines, order",
+        "Counts your text for 12 places, from an X post to a text message",
+        "Symbols, dividers and text faces"
+      ]
+    },
+    {
       "version": "1.1",
       "date": "2026-12-29",
       "notes": [
